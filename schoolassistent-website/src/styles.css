@@ -1,0 +1,43 @@
+
+:root{
+  --blue:#0b6ef6;
+  --green:#16a34a;
+  --muted:#6b7280;
+  --bg:#ffffff;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#0f172a;}
+.container{max-width:1100px; margin:0 auto; padding:0 24px;}
+.header-space{height:80px}
+.hero{background:linear-gradient(90deg,var(--blue),var(--green)); color:white; padding:20px 0;}
+.brand{display:flex; align-items:center; gap:12px;}
+.brand h1{margin:0; font-size:20px;}
+.tag{opacity:0.95; font-size:13px;}
+.nav{display:flex; gap:18px; align-items:center;}
+.nav a{color:white; text-decoration:none;}
+.nav .btn{background:white; color:var(--blue); padding:8px 12px; border-radius:8px; font-weight:600;}
+.intro{display:flex; gap:24px; align-items:center; padding:40px 0;}
+.intro h2{font-size:28px; margin:0;}
+.actions{margin-top:18px; display:flex; gap:12px;}
+.primary{background:var(--blue); color:white; padding:10px 14px; border-radius:8px; text-decoration:none;}
+.secondary{border:1px solid #e5e7eb; padding:10px 14px; border-radius:8px; text-decoration:none; color:var(--muted);}
+.hero-card{background:linear-gradient(180deg,#ffffff,#f8fafc); padding:18px; border-radius:12px; text-align:center; box-shadow:0 6px 18px rgba(12,18,70,0.06);}
+.grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; padding:20px 0;}
+.card{background:white; padding:18px; border-radius:10px; box-shadow:0 6px 18px rgba(2,6,23,0.03);}
+.how{padding:20px 0;}
+.steps{display:flex; gap:12px;}
+.step{background:white; padding:16px; border-radius:8px; flex:1; box-shadow:0 6px 18px rgba(2,6,23,0.03);}
+.form-section{padding:24px 0;}
+.grid2{display:grid; grid-template-columns:repeat(2,1fr); gap:12px;}
+.grid2 input, .grid2 select, .grid2 textarea{padding:12px; border:1px solid #e6e6e6; border-radius:8px; width:100%;}
+.submit{margin-top:12px; background:var(--green); color:white; padding:12px 14px; border-radius:8px; border:none;}
+.footer{background:#0f172a; color:white; padding:32px 0; margin-top:40px;}
+.footer-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+.footer a{color:#d1d5db; text-decoration:none;}
+.copyright{text-align:center; padding:12px 0; color:#9ca3af; font-size:13px;}
+@media(max-width:900px){
+  .intro{flex-direction:column;}
+  .grid3{grid-template-columns:1fr;}
+  .grid2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
